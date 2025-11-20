@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply min-h-screen flex flex-col items-center bg-fixed bg-center bg-cover;
+  background-image:
+    linear-gradient(rgba(0,120,60,0.35), rgba(0,120,60,0.35)),
+    url("https://images.unsplash.com/photo-1622733416190-e01a5da760c1?auto=format&fit=crop&w=1600&q=60");
+}
